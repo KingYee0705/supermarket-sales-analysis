@@ -53,7 +53,7 @@ revenue trends, product performance and purchasing patterns.
 
 ## View Analysis
 
-[Open Jupyter Notebook](supermarket-sales-eda.ipynb)
+[Open Jupyter Notebook](supermarket-sales-analysis-eda.ipynb)
 
 ## Future Improvements
 
