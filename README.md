@@ -1,4 +1,4 @@
-<img width="1380" height="580" alt="image" src="https://github.com/user-attachments/assets/eed4ca1a-0a9b-4217-b2f7-d7a65082eddc" /># Supermarket Sales Analysis
+# Supermarket Sales Analysis
 
 ## Project Overview
 
